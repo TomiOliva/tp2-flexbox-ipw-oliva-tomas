@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Diario Demo - Portada</title>
+  <meta name="description" content="Portada de diario perruno con Flexbox.">
+  <link rel="stylesheet" href="assets/css/normalize.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="#">El Diario Perruno de Tomi :)</a>
+      <span class="date">Lun, 29 Sep 2025</span>
+
+      <!-- Menú hamburguesa -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="hamburger" aria-label="Abrir menú">&#9776;</label>
+
+      <nav class="site-nav" aria-label="Secciones">
+        <a href="#">Últimas</a>
+        <a href="#">Salud</a>
+        <a href="#">Bienestar</a>
+        <a href="#">Entrenamiento</a>
+        <a href="#">Adopciones</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <article class="card card-hero">
+        <a href="#" target="_blank" rel="noopener noreferrer">
+          <img src="images/perro-chocolate.jpeg" alt="Perro cerca de chocolate">
+        </a>
+        <div class="card-body">
+          <h1>
+            <a href="#" target="_blank" rel="noopener noreferrer">
+              ¿Qué pasa si un perro come chocolate?
+            </a>
+          </h1>
+          <p>Guía rápida para dueños: por qué el chocolate es peligroso, síntomas a vigilar y cómo actuar ante la ingestión.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid-main">
+      <div class="main-col">
+        <article>
+          <h2>¿Por qué es peligroso?</h2>
+          <p>El cacao contiene <strong>teobromina</strong> y cafeína. Los perros la metabolizan muy lento y puede afectar el sistema nervioso y cardiovascular. Cuanto más oscuro el chocolate, mayor concentración.</p>
+        </article>
+
+        <article>
+          <h2>Síntomas frecuentes</h2>
+          <p>Según la cantidad y el peso del perro, pueden aparecer:</p>
+          <ul>
+            <li>Vómitos y diarrea</li>
+            <li>Agitación, taquicardia</li>
+            <li>Temblores, convulsiones en casos severos</li>
+          </ul>
+        </article>
+
+        <article>
+          <h2>Qué hacer si comió</h2>
+          <ol>
+            <li>Anotá <em>tipo de chocolate</em> y <em>cantidad</em> aproximada.</li>
+            <li>Contactá al veterinario de inmediato y seguí sus indicaciones.</li>
+            <li>No induzcas el vómito salvo indicación profesional.</li>
+          </ol>
+        </article>
+
+        <article>
+          <h2>Prevención</h2>
+          <p>Guardá chocolates fuera de su alcance y educá a la familia para no ofrecer “premios” riesgosos. Optá por snacks diseñados para perros.</p>
+        </article>
+      </div>
+
+      <aside class="sidebar" aria-label="Notas relacionadas">
+        <h2>Relacionadas</h2>
+        <ul>
+          <li><a href="#">Alimentos humanos que los perros no deben comer</a></li>
+          <li><a href="#">Primeros auxilios básicos para tu mascota</a></li>
+          <li><a href="#">Cómo elegir premios seguros para perros</a></li>
+        </ul>
+
+        <!-- Publicidad -->
+        <div class="ad" style="margin-top:16px;">
+          <a href="#"><img src="images/pet-add.jpg" alt="Publicidad 300x250"></a>
+        </div>
+      </aside>
+    </section>
+
+    <!--Destacadas-->
+    <section class="featured">
+      <article class="card">
+        <img src="images/perro-feliz.jpeg" alt="Consulta veterinaria">
+        <h2><a href="#">Cómo armar un botiquín canino en casa</a></h2>
+      </article>
+      <article class="card">
+        <img src="images/perro-corriendo.jpg" alt="Perros en parque">
+        <h2><a href="#">Rutinas de paseo según edad y clima</a></h2>
+      </article>
+      <article class="card">
+        <img src="images/perro-paseando.jpg" alt="Alimentación canina">
+        <h2><a href="#">Transición de alimento: pasos y tiempos</a></h2>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <small>© 2025 El Diario de Tomi · Fuente base: 
+        <a href="#" target="_blank" rel="noopener noreferrer">Tomás Oliva - UAI - 41161512</a>
+      </small>
+    </div>
+  </footer>
+</body>
+</html>
